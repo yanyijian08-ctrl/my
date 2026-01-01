@@ -1,0 +1,18 @@
+
+{
+  "name": "TrackMaster 田径管理",
+  "short_name": "田径管家",
+  "description": "田径队智能打卡与管理系统",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3061/3061140.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

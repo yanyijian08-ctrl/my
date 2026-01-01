@@ -1,0 +1,7 @@
+{
+  "name": "TrackMaster - 田径队智能管理平台",
+  "description": "一个为校园田径队设计的全方位管理系统，支持运动员打卡、教练点评、队长管理以及AI助教功能。采用移动端优先设计，让沟通与管理随时随地进行。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
